@@ -3,3 +3,7 @@ You may notice that there are multiple versions for Cryptalis. This is for prese
 * [Cryptalis Versions](#Cryptalis-Versions)
 
 # Cryptalis Versions
+## Speedalis
+### Speedalis 1.0.0
+The first ever version. Insecure but fast. **Do not use for any purposes other than testing**
+## Italis
