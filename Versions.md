@@ -7,13 +7,13 @@ You may notice that there are multiple versions for Cryptalis. This is for prese
 ### Speedalis v1.0.0
 The first ever version. Insecure but fast. **Do not use for any purposes other than testing**
 ### Speedalis v4.0.0
-Updated to Argon2 with SHA256 salt for increased security. argon2-cffi dependency now required
+Updated to Argon2 with SHA256 salt for increased security. `argon2-cffi` dependency now required
 ### Speedalis v4.1.0
 Added Characters like backwards quotes for greater text compatibility
 ### Speedalis v4.1.1
 Improved Readability and patched bug that broke decryption
 ### Speedalis v4.2.0
-Added auto-copying to clipboard for convenience. pyperclip dependency now required
+Added auto-copying to clipboard for convenience. `pyperclip` dependency now required
 ## Italis
 ### Italis v4.0.0
 Updated to Argon2 with SHA256 salt for increased security. argon2-cffi dependency now required
